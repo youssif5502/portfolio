@@ -1,0 +1,365 @@
+/* start var  */
+  :root{
+    --bg-color: #080808;
+    --second-bg-color: #101010;
+    --text-color: white;
+    --main-color: #ea580c;
+  }
+/* end var  */
+/* start global rules  */
+*{
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+::selection {
+  background-color: var(--main-color); /* لون التحديد */
+  color: white; /* لون النص */
+}
+body{
+    font-family: "Work Sans", sans-serif;
+}
+html{
+  font-size: 60%;
+  overflow-x: hidden;
+}
+.container{
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* small */
+@media(min-width: 768px){
+    .container{
+        width: 790px;
+    }
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+body{
+  background-color: var(--bg-color);
+  color: var(--text-color);  
+}
+/* end global rules  */
+/* start header  */
+  .header{
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 4rem 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background-color: rgb( 0 , 0 , 0 , 0.3);
+    backdrop-filter: blur(10px);
+    z-index: 100000;
+  }
+  .logo{
+    font-size: 3rem;
+    color: var(--text-color);
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+  }
+  .logo:hover{
+    transform: scale(1.1);
+  }
+  span{
+    background: linear-gradient(
+      270deg,
+      #DF8908,
+      #ff1d15
+    );
+     background-clip: text;
+    color: transparent;
+  }
+  .links a{
+    color: white;
+    margin-left: 4rem;
+    font-size: 1.8rem;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    border-bottom: 3px solid transparent;
+  }
+  .links a:hover{
+    color: var(--main-color);
+    border-bottom: 3px solid var(--main-color);
+  }
+  .button button{
+    color: var(--text-color);
+        background: linear-gradient(
+      270deg,
+      #DF8908,
+      #ff1d15
+    );
+    border-radius: 3rem;
+    font-size: 1.8rem;
+    padding: 1rem 2rem;
+    text-wrap: nowrap;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    letter-spacing: 1px;
+    border: none;
+    box-shadow: 0 0 25px transparent;
+  }
+  .button button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 25px var(--main-color);
+  }
+/* end header  */
+  section{
+  min-height: 100vh;
+  padding: 10rem 15%;
+}
+/* start home section  */
+    .home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      gap: 15rem;
+  }
+   .content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+  }
+   .content h1{
+    font-size: 8rem;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    line-height: 1;
+  }
+  .content h3{
+    margin: 1rem 0;
+    font-size: 4rem;
+  }
+   .content p{
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.8;
+  }
+   .img img{
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.4s ease-in-out;
+  }
+  .img img:hover{
+    box-shadow: 0 0 25px var(--main-color),
+                0 0 50px var(--main-color),
+                0 0 100px var(--main-color)
+  }
+  .home .icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    padding: 1rem;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    color: var(--main-color);
+    margin: 3rem 0.5rem;
+    transition: 0.3s ease-in-out;
+  }
+   .home .icons a:hover{
+    color: var(--text-color);
+    background-color: var(--main-color);
+    transform: scale(1.2) translateY(-5px);
+    box-shadow: 0 0 25px var(--main-color);
+   }
+   .buttons{
+    display: flex;
+    gap: 1.5rem;
+   }
+   .buttons .btn{
+    display: inline-block;
+    padding: 1rem 3rem;
+    background: var(--main-color);
+    box-shadow: 0 0 25px var(--main-color);
+    border-radius: 3rem;
+    font-size: 1.8rem;
+    color: black;
+    border: 2px solid transparent;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+   }
+   .buttons .btn:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 25px var(--main-color);
+    box-shadow: 0 0 50px var(--main-color);
+   }
+   .buttons .btn:nth-child(2){
+    background-color: black;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    box-shadow: 0 0 25px transparent;
+   }
+   .buttons .btn:nth-child(2):hover{
+     box-shadow: 0 0 25px var(--main-color);
+     background-color: var(--main-color);
+     color: black;
+   }
+/* end home section  */
+   .about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+    background: var(--second-bg-color);
+   }
+   .about-img img{
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    transition: 0.3s ease-in-out;
+   }
+   .about-img img:hover{
+     box-shadow: 0 0 25px var(--main-color);
+      box-shadow: 0 0 50px var(--main-color);
+       box-shadow: 0 0 100px var(--main-color);
+   }
+   .about-content h2{
+    font-size: 7rem;
+   text-align: left;
+   }
+   .about-content p{
+    font-size: 1.8rem;
+       margin: 3rem 0;
+  }
+.about-content .btn{
+  display: inline-block;
+  padding: 1rem 3rem;
+  color: black;
+  border: 2px solid transparent;
+  background-color: var(--main-color);
+  border-radius: 3rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  box-shadow: 0 0 25px var(--main-color);
+  transition: 0.3s ease-in-out;
+}
+  .about-content .btn:hover{
+    box-shadow: 0 0 25px var(--main-color);
+    box-shadow: 0 0 50px var(--main-color);
+    transform: scale(1.08);
+  }
+  .heading{
+    text-align: center;
+    font-size: 7rem;
+    margin: 5rem 0;
+  }
+  .services{
+    background-color: var(--bg-color);
+    color: black;
+  }
+  .services h2{
+    color: white;
+  }
+  .services-container{
+   display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  align-items: center;
+  gap: 2.5rem;
+  }
+  .services-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--main-color);
+    height: 600px;
+    border-radius: 3rem;
+    cursor: pointer;
+    border: 5px solid transparent;
+    transition: 0.4s ease-in-out;
+  }
+   .services-box:hover{
+    background-color: var(--second-bg-color);
+    color: var(--text-color);
+      border: 5px solid var(--main-color);
+      transform: scale(1.03);
+   }
+   .services-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 5rem;
+   }
+    .services-info h4{
+      font-size: 4rem;
+      margin: 2rem 0;
+      font-weight: 800;
+    }
+    .services-info p{
+      font-size: 1.4rem;
+      font-weight: 600;
+      line-height: 1.7;
+    }
+    .services-info i{
+      font-size: 8rem;
+    }
+    .contact{
+      background-color: var(--bg-color);
+    }
+    .contact h2{
+      margin-bottom: 3rem;
+      color: var(--text-color);
+    }
+    .contact form{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 3rem;
+      margin: 5rem 0;
+    }
+    .contact form .input-box input,
+    .contact form textarea{
+      width: 100%;
+      padding: 2.5rem;
+      font-size: 1.8rem;
+      color: var(--text-color);
+      background-color: var(--bg-color);
+      border-radius: 2rem;
+      border: 2px solid var(--main-color);
+      margin: 1.5rem 0;
+      resize: none;
+    }
+    .input-group-2 .btn{
+      background-color: var(--main-color);
+      border-radius: 4rem;
+      padding: 1rem 3rem;
+      font-size: 2rem;
+      font-weight: 600;
+        border: none;
+        outline: none;
+        cursor: pointer;
+        box-shadow: 0 0 25px var(--main-color);
+        transition: 0.3s ease-in-out;
+    }
+     .input-group-2 .btn:hover{
+      box-shadow: 0 0 25px var(--main-color);
+      box-shadow: 0 0 50px var(--main-color);
+      transform: scale(1.08);
+      background-color: black;
+      color: white;
+     }
